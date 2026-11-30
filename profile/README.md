@@ -2,8 +2,6 @@
 
 <img width="2719" height="1360" alt="STAR_2_1_negativo" src="https://github.com/user-attachments/assets/e53fee8f-4586-4c49-8350-340446a3114c" />
 
-
-
 ## STAR UMA | University of Málaga
 
 **STAR UMA is a robotics team with the aim of building robots for participating in diferent robotics competitions.**
@@ -30,6 +28,17 @@ This Github organization contains code, documentation and additional material el
 - [Courses and Tutorials](https://github.com/RoboRescueUMA/rr_welcome_kit)
 - [Others](https://github.com/RoboRescueUMA/.github/blob/main/docs/others_repos.md)
 -->
+
+## Partners and Collaborators
+
+<img width="174" height="161" alt="logo_uma" src="https://github.com/user-attachments/assets/b3f18c74-de07-4d76-a3e8-6fccb8fe4d28" />
+
+<img width="441" height="161" alt="logo_Eii" src="https://github.com/user-attachments/assets/dd652ddb-bebe-427b-8c90-3e447e105508" />
+
+<img width="163" height="161" alt="logo_isa" src="https://github.com/user-attachments/assets/d780592c-900c-4154-a999-b8c63623f779" />
+
+<img width="200" height="161" alt="logo_IMECH" src="https://github.com/user-attachments/assets/1d375fa7-990e-48ce-8d1e-a80062b7775f" />
+
 
 ## STAR Mentors
 
