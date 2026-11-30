@@ -31,7 +31,7 @@ This Github organization contains code, documentation and additional material el
 - [Others](https://github.com/RoboRescueUMA/.github/blob/main/docs/others_repos.md)
 -->
 
-## STAR Colaborative Professors
+## STAR Mentors
 
   - Gandarias Palacios, Juan Manuel
   - Gómez de Gabriel, Jesús Manuel
